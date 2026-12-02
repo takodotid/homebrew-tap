@@ -5,23 +5,23 @@ class Tack < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/takodotid/tack/releases/download/v1.7.0/tack-v1.7.0-darwin-arm64.tar.gz"
-      sha256 "ff15744d7466093b5a3b4bcee2c61260cc5fb8cab0bed6a0c6f2e31a1f2b7bbe"
+      url "https://github.com/takodotid/tack/releases/download/v1.7.1/tack-v1.7.1-darwin-arm64.tar.gz"
+      sha256 "c44bf362446fc1b82adac2700f9ca6215f43c4f719b4f5513caaa7aac518c62a"
     end
     on_intel do
-      url "https://github.com/takodotid/tack/releases/download/v1.7.0/tack-v1.7.0-darwin-amd64.tar.gz"
-      sha256 "f44059056a26c6d708d5e9498fe09428689347ab60c9a5ac0e4e1b9c49b4dd42"
+      url "https://github.com/takodotid/tack/releases/download/v1.7.1/tack-v1.7.1-darwin-amd64.tar.gz"
+      sha256 "0df5ea5e52f5ba9f5b5e91443ff55045c89380e16d7784294a757ab601625b7d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/takodotid/tack/releases/download/v1.7.0/tack-v1.7.0-linux-arm64.tar.gz"
-      sha256 "8c4d0346c32ac614ab80c29a09e5ea7291d45b90b56978ea60a5b250a66ac288"
+      url "https://github.com/takodotid/tack/releases/download/v1.7.1/tack-v1.7.1-linux-arm64.tar.gz"
+      sha256 "d23245bc736f4d6d53bff0e49943c8623c1c4005ce4713d75ebaab5a41c216a1"
     end
     on_intel do
-      url "https://github.com/takodotid/tack/releases/download/v1.7.0/tack-v1.7.0-linux-amd64.tar.gz"
-      sha256 "810ef9778877b38b4cccbc71c67a812bf8a8f98fa5a0a4bfe71b385c28220a82"
+      url "https://github.com/takodotid/tack/releases/download/v1.7.1/tack-v1.7.1-linux-amd64.tar.gz"
+      sha256 "bce4bba849df33fceeffe6ebbe859d171b90506e9f304a5bccac4df040951104"
     end
   end
 
