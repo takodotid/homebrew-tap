@@ -5,23 +5,23 @@ class Strait < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/takodotid/strait/releases/download/v1.6.1/strait_v1.6.1_darwin_arm64.tar.gz"
-      sha256 "38e08ce0633e657990f0677ec0456b5b3a5407acf5560d36eb26c6a4c6034d96"
+      url "https://github.com/takodotid/strait/releases/download/v1.6.2/strait_v1.6.2_darwin_arm64.tar.gz"
+      sha256 "ef7edfad33e94781b73b9aeae56ec8c2e4e44a11e1ac6eac7ab241139e102a71"
     end
     on_intel do
-      url "https://github.com/takodotid/strait/releases/download/v1.6.1/strait_v1.6.1_darwin_amd64.tar.gz"
-      sha256 "ac7b0fc3ade151d02b32764c0ef3eecbe015b724c0562e612f2fe8992ca24c6d"
+      url "https://github.com/takodotid/strait/releases/download/v1.6.2/strait_v1.6.2_darwin_amd64.tar.gz"
+      sha256 "79bee8fe0d4150605df01575d80960b0635ea8999fb804bb8db85e2ade5b697a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/takodotid/strait/releases/download/v1.6.1/strait_v1.6.1_linux_arm64.tar.gz"
-      sha256 "cda23adbe78f2778ea4f4626694517ca9707d3875a7e8a5a0caf064233186d7f"
+      url "https://github.com/takodotid/strait/releases/download/v1.6.2/strait_v1.6.2_linux_arm64.tar.gz"
+      sha256 "a92123ed539b03a1eca6225211e9460494e15b840c63de23410ed9bf368ccbf4"
     end
     on_intel do
-      url "https://github.com/takodotid/strait/releases/download/v1.6.1/strait_v1.6.1_linux_amd64.tar.gz"
-      sha256 "d34cc1307c85819e61e79db0d9aee347031831d5fdffdf2da40239cec6da4ffc"
+      url "https://github.com/takodotid/strait/releases/download/v1.6.2/strait_v1.6.2_linux_amd64.tar.gz"
+      sha256 "2d187b4afe7550a6b0cffb5c0fc36225865f3fdd930ee721082b49f75403a7fb"
     end
   end
 
