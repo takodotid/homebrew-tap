@@ -5,23 +5,23 @@ class Circuit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/takodotid/circuit/releases/download/v1.4.0/circuit-darwin-arm64"
-      sha256 "21cffe97952767183b0a5659e77b5fe767bc0ebd69fec3b61952a74ef720fe02"
+      url "https://github.com/takodotid/circuit/releases/download/v1.5.0/circuit-darwin-arm64"
+      sha256 "3612c16a49d301f8061759789075689eefe5f9f9d76e0bcbabc48f2171616fa0"
     end
     on_intel do
-      url "https://github.com/takodotid/circuit/releases/download/v1.4.0/circuit-darwin-x64"
-      sha256 "fbe80431d18b43ba02494f89faea91baf3098ed326fadaf853d6a673f3cef239"
+      url "https://github.com/takodotid/circuit/releases/download/v1.5.0/circuit-darwin-x64"
+      sha256 "280c9879c98d947db0e98d94e3aca9fb9005a376569c9b52de6cc5c77e21cd01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/takodotid/circuit/releases/download/v1.4.0/circuit-linux-arm64"
-      sha256 "c22201871747a8799ef8a4c224938a469a2072d6998c234658d7df922176d4f8"
+      url "https://github.com/takodotid/circuit/releases/download/v1.5.0/circuit-linux-arm64"
+      sha256 "ca54fbc73f02a3c153bb2a16741eb937f313dc0b7e4380572dffd2aca9df3f19"
     end
     on_intel do
-      url "https://github.com/takodotid/circuit/releases/download/v1.4.0/circuit-linux-x64"
-      sha256 "6341d3702c15365661eaa35b22b4eaf73139b0f3f084110985691895f1544b02"
+      url "https://github.com/takodotid/circuit/releases/download/v1.5.0/circuit-linux-x64"
+      sha256 "ac91af3544cef6bd2637fec4490b5aef0bf587af9f484ad5c0e88fdff960c611"
     end
   end
 
